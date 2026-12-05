@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0B2347" />
+  <!-- Orange Top Swoosh -->
+  <path
+    d="M22 17C32 10 47 9 54 14C56 16 57 19 55 21C53 18 48 16 42 15C35 14 28 16 22 17Z"
+    fill="#FF6B00"
+  />
+  <!-- White Bottom Swoosh -->
+  <path
+    d="M14 48C14 52 19 55 28 55C38 55 47 51 54 46C45 50 35 52 27 51C22 50 19 49 18 48H14Z"
+    fill="#FFFFFF"
+  />
+  <!-- Bold Italic A -->
+  <g transform="skewX(-14)">
+    <path
+      d="M24 46L34 19H43L47 46H39L38 40H30L28 46H24ZM32 35H37L36 27L32 35Z"
+      fill="#FFFFFF"
+    />
+    <path d="M27 38L36 33L34 38H27Z" fill="#FF6B00" />
+  </g>
+</svg>
