@@ -62,12 +62,6 @@ export const COMPANY_INFO = {
     line1: "907/B2, Rayarpalayam, Somanur Road, Karumathampatti,",
     line2: "Coimbatore, Avanashi, Tamil Nadu – 641659",
   },
-  warehouseAddress: {
-    label: "Warehouse Address",
-    company: "AMPROK INDUSTRIES PRIVATE LIMITED",
-    line1: "No. 13-1, Maruthamalai Gounder Layout, R.K. Puram,",
-    line2: "Ganapathi, Coimbatore, Tamil Nadu – 641006",
-  },
 };
 
 export const HERO_SLIDES: HeroSlide[] = [
@@ -80,18 +74,18 @@ export const HERO_SLIDES: HeroSlide[] = [
     description:
       "Welcome to AMPROK INDUSTRIES PRIVATE LIMITED — your trusted brand for industrial electric motors and power transmission solutions engineered for reliability and long-lasting durability.",
     ctaLabel: "Explore Products",
-    ctaHref: "#products",
+    ctaHref: "/products",
   },
   {
     id: 2,
     image: "/images/hero/hero-2.png",
-    badge: "IE2 / IE3 / IE4 Precision Windings",
+    badge: "IE2 / IE3 Precision Windings",
     title: "ENGINEERING RELIABILITY.",
     highlight: "BUILDING EXCELLENCE.",
     description:
       "Precision copper-wound stators and Class 'F' insulation systems built to IS 12615 & IEC standards for continuous S1 industrial duty.",
     ctaLabel: "About AMPROK",
-    ctaHref: "#about",
+    ctaHref: "/#about",
   },
   {
     id: 3,
@@ -102,7 +96,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     description:
       "Lightweight all-aluminum NMRV worm gearboxes with universal mounting and reduction ratios from 7.5:1 to 100:1 for conveyors and automation.",
     ctaLabel: "View Gearboxes",
-    ctaHref: "#products",
+    ctaHref: "/products",
   },
   {
     id: 4,
@@ -112,8 +106,8 @@ export const HERO_SLIDES: HeroSlide[] = [
     highlight: "QUIET PRECISION.",
     description:
       "Robust cast iron inline helical gearboxes featuring precision-ground helical gears and reduction ratios from 3.50:1 to 160:1.",
-    ctaLabel: "Technical Specs",
-    ctaHref: "#products",
+    ctaLabel: "View Products",
+    ctaHref: "/products",
   },
   {
     id: 5,
@@ -123,8 +117,8 @@ export const HERO_SLIDES: HeroSlide[] = [
     highlight: "TRANSMISSION SOLUTIONS.",
     description:
       "Seamless integration of AMPROK electric motors with worm and helical gearboxes — ready for heavy-duty continuous industrial operation.",
-    ctaLabel: "Request a Quote",
-    ctaHref: "#contact",
+    ctaLabel: "Contact Us",
+    ctaHref: "/#contact",
   },
 ];
 
@@ -133,18 +127,12 @@ export const ABOUT_CONTENT = {
   heading: "ENGINEERING RELIABILITY. BUILDING INDUSTRIAL EXCELLENCE.",
   paragraphs: [
     "AMPROK Industries Pvt. Ltd. is an industrial motor and gearbox brand focused on delivering quality-driven products for diverse industrial applications. We develop our product portfolio through a commitment to engineering standards, manufacturing quality and customer requirements.",
-    "Our range includes three-phase and single-phase electric motors, IE2, IE3 & IE4 energy-efficient motors, worm gearboxes, helical gearboxes and integrated gear motors.",
+    "Our range includes three-phase and single-phase electric motors, IE2 & IE3 energy-efficient motors, worm gearboxes, helical gearboxes and integrated gear motors.",
     "Through our own-brand and OEM manufacturing approach, we aim to deliver reliable, competitive and application-oriented solutions to customers across India and international markets.",
   ],
   commitmentTitle: "Our Commitment",
   commitmentText:
     "To build AMPROK into a recognized industrial brand through product quality, engineering excellence, innovation and customer satisfaction.",
-  stats: [
-    { value: "0.18 – 37 kW", label: "Motor Power Range" },
-    { value: "IE2 / IE3 / IE4", label: "Energy Efficiency" },
-    { value: "Up to 160:1", label: "Gear Reduction Ratios" },
-    { value: "IP55 – IP66", label: "Ingress Protection" },
-  ],
 };
 
 export const PRODUCTS: ProductItem[] = [
@@ -164,7 +152,7 @@ export const PRODUCTS: ProductItem[] = [
     ],
     badge: "Frame 63 – 225 | 0.18 – 37 kW",
     highlights: [
-      "AC Squirrel Cage Induction Motor (IE2 / IE3 / IE4)",
+      "AC Squirrel Cage Induction Motor (IE2 / IE3)",
       "Duty S1 / Continuous operation up to 50°C ambient",
       "IP55 / IP65 / IP66 protection with Class 'F' insulation",
     ],
@@ -428,7 +416,7 @@ export const WHY_CHOOSE_ITEMS: WhyChooseItem[] = [
   },
   {
     title: "Energy Efficiency",
-    description: "IE2, IE3 & IE4 energy-efficient motor solutions.",
+    description: "IE2 & IE3 energy-efficient motor solutions.",
     iconName: "zap",
   },
   {

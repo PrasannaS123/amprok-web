@@ -1,7 +1,7 @@
 import { Navbar } from "@/components/Navbar";
 import { HeroSlider } from "@/components/HeroSlider";
 import { AboutSection } from "@/components/AboutSection";
-import { ProductsSection } from "@/components/ProductsSection";
+import { LandingProductShowcase } from "@/components/LandingProductShowcase";
 import { WhyChooseAndIndustries } from "@/components/WhyChooseAndIndustries";
 import { ContactAndFooter } from "@/components/ContactAndFooter";
 
@@ -12,7 +12,7 @@ export default function HomePage() {
       <main className="flex-1">
         <HeroSlider />
         <AboutSection />
-        <ProductsSection />
+        <LandingProductShowcase />
         <WhyChooseAndIndustries />
         <ContactAndFooter />
       </main>

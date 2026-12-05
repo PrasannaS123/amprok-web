@@ -48,7 +48,7 @@ export function WhyChooseAndIndustries() {
               </span>
               <span className="w-8 h-0.5 bg-[#FF6B00]" />
             </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0B2347] mb-4">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0B2347] mb-4">
               Your Reliable Partner in Industrial Power Transmission
             </h2>
           </motion.div>
@@ -154,7 +154,7 @@ export function WhyChooseAndIndustries() {
               </span>
               <span className="w-8 h-0.5 bg-[#FF6B00]" />
             </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0B2347] mb-4">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0B2347] mb-4">
               Serving Diverse Industrial Sectors
             </h2>
             <p className="text-slate-600 text-base sm:text-lg">

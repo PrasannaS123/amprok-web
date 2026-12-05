@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import {
   MapPin,
@@ -12,7 +13,6 @@ import {
   AlertCircle,
   Loader2,
   Building2,
-  Warehouse,
 } from "lucide-react";
 import { COMPANY_INFO, PRODUCTS } from "@/data/amprokData";
 import { AmprokLogo } from "./AmprokLogo";
@@ -75,7 +75,7 @@ export function ContactAndFooter() {
   return (
     <>
       {/* Contact Section */}
-      <section id="contact" className="py-20 lg:py-28 bg-white">
+      <section id="contact" className="py-16 sm:py-20 lg:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div
             className={
@@ -86,10 +86,10 @@ export function ContactAndFooter() {
           >
             {/* Contact Info */}
             <motion.div
-              initial={{ opacity: 0, x: -24 }}
-              whileInView={{ opacity: 1, x: 0 }}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.25 }}
-              transition={{ duration: 0.55 }}
+              transition={{ duration: 0.5 }}
               className={
                 SHOW_ENQUIRY_FORM ? "lg:col-span-6 space-y-6" : "space-y-8"
               }
@@ -97,19 +97,20 @@ export function ContactAndFooter() {
               <div className={SHOW_ENQUIRY_FORM ? "" : "text-center"}>
                 <div className="inline-flex items-center gap-3 mb-3">
                   <span className="w-8 h-0.5 bg-[#FF6B00]" />
-                  <span className="text-sm font-bold uppercase tracking-widest text-[#FF6B00]">
+                  <span className="text-xs sm:text-sm font-bold uppercase tracking-widest text-[#FF6B00]">
                     Contact Us
                   </span>
                   {!SHOW_ENQUIRY_FORM && (
                     <span className="w-8 h-0.5 bg-[#FF6B00]" />
                   )}
                 </div>
-                <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0B2347] mb-3">
+                <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0B2347] mb-3">
                   LET&apos;S POWER YOUR INDUSTRY TOGETHER.
                 </h2>
                 <p
-                  className={`text-slate-600 text-base leading-relaxed ${SHOW_ENQUIRY_FORM ? "" : "max-w-2xl mx-auto"
-                    }`}
+                  className={`text-slate-700 text-sm sm:text-base leading-relaxed ${
+                    SHOW_ENQUIRY_FORM ? "" : "max-w-2xl mx-auto"
+                  }`}
                 >
                   Looking for the right motor or gearbox for your application?
                   Our team is ready to assist with product selection, technical
@@ -117,55 +118,30 @@ export function ContactAndFooter() {
                 </p>
               </div>
 
-              {/* Address Cards */}
-              <div
-                className={
-                  SHOW_ENQUIRY_FORM
-                    ? "space-y-4"
-                    : "grid md:grid-cols-2 gap-5"
-                }
-              >
-                <div className="flex items-start gap-4 p-5 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-[#FF6B00]/40 transition-colors">
-                  <div className="w-11 h-11 rounded-xl bg-[#0B2347] text-white flex items-center justify-center shrink-0">
-                    <Building2 className="w-5 h-5 text-[#FF6B00]" />
-                  </div>
-                  <div>
-                    <div className="text-xs font-bold uppercase tracking-wider text-[#FF6B00] mb-1">
-                      {COMPANY_INFO.registeredAddress.label}
-                    </div>
-                    <div className="text-sm font-bold text-[#0B2347]">
-                      {COMPANY_INFO.registeredAddress.company}
-                    </div>
-                    <p className="text-sm text-slate-600 mt-0.5 leading-relaxed">
-                      {COMPANY_INFO.registeredAddress.line1}{" "}
-                      {COMPANY_INFO.registeredAddress.line2}
-                    </p>
-                  </div>
+              {/* Registered Address Card (Warehouse Address removed) */}
+              <div className="flex items-start gap-4 p-5 sm:p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#FF6B00]/40 transition-colors">
+                <div className="w-11 h-11 rounded-xl bg-[#0B2347] text-white flex items-center justify-center shrink-0">
+                  <Building2 className="w-5 h-5 text-[#FF6B00]" />
                 </div>
-
-                <div className="flex items-start gap-4 p-5 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-[#FF6B00]/40 transition-colors">
-                  <div className="w-11 h-11 rounded-xl bg-[#0B2347] text-white flex items-center justify-center shrink-0">
-                    <Warehouse className="w-5 h-5 text-[#FF6B00]" />
+                <div>
+                  <div className="text-xs font-bold uppercase tracking-wider text-[#FF6B00] mb-1">
+                    {COMPANY_INFO.registeredAddress.label}
                   </div>
-                  <div>
-                    <div className="text-xs font-bold uppercase tracking-wider text-[#FF6B00] mb-1">
-                      {COMPANY_INFO.warehouseAddress.label}
-                    </div>
-                    <div className="text-sm font-bold text-[#0B2347]">
-                      {COMPANY_INFO.warehouseAddress.company}
-                    </div>
-                    <p className="text-sm text-slate-600 mt-0.5 leading-relaxed">
-                      {COMPANY_INFO.warehouseAddress.line1}{" "}
-                      {COMPANY_INFO.warehouseAddress.line2}
-                    </p>
+                  <div className="text-sm sm:text-base font-bold text-[#0B2347]">
+                    {COMPANY_INFO.registeredAddress.company}
                   </div>
+                  <p className="text-sm text-slate-700 mt-1 leading-relaxed">
+                    {COMPANY_INFO.registeredAddress.line1}{" "}
+                    {COMPANY_INFO.registeredAddress.line2}
+                  </p>
                 </div>
               </div>
 
+              {/* Phone & Full Email */}
               <div className="grid grid-cols-1 sm:grid-cols-12 gap-4">
                 <a
                   href={COMPANY_INFO.phoneHref}
-                  className="sm:col-span-5 flex items-center gap-3.5 p-4 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-[#FF6B00] transition-colors"
+                  className="sm:col-span-5 flex items-center gap-3.5 p-4 sm:p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#FF6B00] transition-colors"
                 >
                   <div className="w-10 h-10 rounded-xl bg-[#FF6B00]/10 text-[#FF6B00] flex items-center justify-center shrink-0">
                     <Phone className="w-5 h-5" />
@@ -182,7 +158,7 @@ export function ContactAndFooter() {
 
                 <a
                   href={COMPANY_INFO.emailHref}
-                  className="sm:col-span-7 flex items-center gap-3.5 p-4 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-[#FF6B00] transition-colors"
+                  className="sm:col-span-7 flex items-center gap-3.5 p-4 sm:p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#FF6B00] transition-colors"
                 >
                   <div className="w-10 h-10 rounded-xl bg-[#FF6B00]/10 text-[#FF6B00] flex items-center justify-center shrink-0">
                     <Mail className="w-5 h-5" />
@@ -212,7 +188,7 @@ export function ContactAndFooter() {
                   <h3 className="text-2xl font-extrabold text-[#0B2347] mb-2">
                     Send an Enquiry
                   </h3>
-                  <p className="text-sm text-slate-500 mb-6">
+                  <p className="text-sm text-slate-600 mb-6">
                     Connect with AMPROK Industries Pvt. Ltd. for product quotes
                     and technical support.
                   </p>
@@ -265,7 +241,10 @@ export function ContactAndFooter() {
                           type="text"
                           value={formData.company}
                           onChange={(e) =>
-                            setFormData({ ...formData, company: e.target.value })
+                            setFormData({
+                              ...formData,
+                              company: e.target.value,
+                            })
                           }
                           placeholder="Your company"
                           className="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm text-[#0B2347] focus:outline-none focus:border-[#FF6B00] focus:ring-2 focus:ring-[#FF6B00]/15"
@@ -396,7 +375,7 @@ export function ContactAndFooter() {
                   <Mail className="w-4 h-4 text-[#FF6B00]" />
                   <a
                     href={COMPANY_INFO.emailHref}
-                    className="hover:text-white transition-colors"
+                    className="hover:text-white transition-colors break-all"
                   >
                     {COMPANY_INFO.email}
                   </a>
@@ -415,20 +394,20 @@ export function ContactAndFooter() {
               </h4>
               <ul className="space-y-2.5 text-sm text-slate-300">
                 {[
-                  { label: "Home", href: "#home" },
-                  { label: "About Us", href: "#about" },
-                  { label: "Products", href: "#products" },
-                  // { label: "Industries", href: "#industries" },
-                  { label: "Why AMPROK", href: "#why-amprok" },
-                  { label: "Contact Us", href: "#contact" },
+                  { label: "Home", href: "/" },
+                  { label: "About Us", href: "/#about" },
+                  { label: "Products", href: "/products" },
+                  { label: "Industries", href: "/#industries" },
+                  { label: "Why AMPROK", href: "/#why-amprok" },
+                  { label: "Contact Us", href: "/#contact" },
                 ].map((l) => (
                   <li key={l.href}>
-                    <a
+                    <Link
                       href={l.href}
                       className="hover:text-[#FF8C38] transition-colors"
                     >
                       {l.label}
-                    </a>
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -440,37 +419,34 @@ export function ContactAndFooter() {
                 Our Products
               </h4>
               <ul className="space-y-2.5 text-sm text-slate-300">
-                <li>Three Phase Motors</li>
-                <li>Single Phase Motors</li>
-                <li>IE2 / IE3 / IE4 Motors</li>
-                <li>Brake Motor Cast Iron</li>
-                <li>NMRV Worm Gearboxes</li>
-                <li>Helical Gearboxes</li>
-                <li>Gear Motors</li>
+                {PRODUCTS.map((p) => (
+                  <li key={p.id}>
+                    <Link
+                      href={`/products/${p.id}`}
+                      className="hover:text-[#FF8C38] transition-colors"
+                    >
+                      {p.title}
+                    </Link>
+                  </li>
+                ))}
               </ul>
             </div>
 
-            {/* Locations */}
+            {/* Location (Registered Office only) */}
             <div className="lg:col-span-3 space-y-4">
               <h4 className="text-sm font-bold uppercase tracking-wider text-white">
-                Coimbatore Facilities
+                Registered Office
               </h4>
-              <div className="text-xs text-slate-300 space-y-1">
+              <div className="text-xs sm:text-sm text-slate-300 space-y-1.5">
                 <div className="font-bold text-[#FF8C38] flex items-center gap-1.5">
-                  <MapPin className="w-3.5 h-3.5" /> Registered Office
+                  <MapPin className="w-4 h-4 shrink-0" />
+                  Coimbatore, Tamil Nadu
                 </div>
                 <p className="leading-relaxed">
+                  {COMPANY_INFO.registeredAddress.company}
+                  <br />
                   {COMPANY_INFO.registeredAddress.line1}{" "}
                   {COMPANY_INFO.registeredAddress.line2}
-                </p>
-              </div>
-              <div className="text-xs text-slate-300 space-y-1">
-                <div className="font-bold text-[#FF8C38] flex items-center gap-1.5">
-                  <MapPin className="w-3.5 h-3.5" /> Warehouse
-                </div>
-                <p className="leading-relaxed">
-                  {COMPANY_INFO.warehouseAddress.line1}{" "}
-                  {COMPANY_INFO.warehouseAddress.line2}
                 </p>
               </div>
             </div>
@@ -478,8 +454,7 @@ export function ContactAndFooter() {
 
           <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
             <p>
-              &copy; 2026 {COMPANY_INFO.name}. All rights
-              reserved.
+              &copy; 2026 {COMPANY_INFO.name}. All rights reserved.
             </p>
             <p>{COMPANY_INFO.website}</p>
           </div>

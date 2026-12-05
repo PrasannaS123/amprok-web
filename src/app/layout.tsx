@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title:
     "AMPROK Industries Private Limited | Industrial Electric Motors & Gearboxes",
   description:
-    "POWERING INDUSTRIES. DRIVING PERFORMANCE. Three-phase & single-phase AC induction motors, cast iron brake motors, IE2/IE3/IE4 motors, NMRV worm gearboxes, inline helical gearboxes and integrated gear motors.",
+    "POWERING INDUSTRIES. DRIVING PERFORMANCE. Three-phase & single-phase AC induction motors, cast iron brake motors, IE2/IE3 motors, NMRV worm gearboxes, inline helical gearboxes and integrated gear motors.",
 };
 
 export default function RootLayout({
