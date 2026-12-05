@@ -1,8 +1,9 @@
+
 import type { NextConfig } from "next";
+import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
 
 const nextConfig: NextConfig = {
   devIndicators: false,
-  output: "export",
   images: {
     unoptimized: true,
   },
@@ -18,4 +19,4 @@ const nextConfig: NextConfig = {
 
 export default nextConfig;
 
-import('@opennextjs/cloudflare').then(m => m.initOpenNextCloudflareForDev());
+initOpenNextCloudflareForDev();
