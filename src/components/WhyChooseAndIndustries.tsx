@@ -138,7 +138,7 @@ export function WhyChooseAndIndustries() {
       </section>
 
       {/* Industries We Serve */}
-      <section id="industries" className="py-20 lg:py-28 bg-slate-50">
+      {/* <section id="industries" className="py-20 lg:py-28 bg-slate-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -193,7 +193,7 @@ export function WhyChooseAndIndustries() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
     </>
   );
 }

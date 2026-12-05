@@ -11,7 +11,7 @@ const NAV_LINKS = [
   { label: "About Us", href: "#about" },
   { label: "Products", href: "#products" },
   { label: "Why AMPROK", href: "#why-amprok" },
-  { label: "Industries", href: "#industries" },
+  // { label: "Industries", href: "#industries" },
   { label: "Contact Us", href: "#contact" },
 ];
 
@@ -57,11 +57,10 @@ export function Navbar() {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          scrolled
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled
             ? "bg-white/95 backdrop-blur-md shadow-lg border-b border-slate-200/80 py-2.5"
             : "bg-gradient-to-b from-[#07162E]/90 via-[#07162E]/50 to-transparent py-4"
-        }`}
+          }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           {/* Logo */}
@@ -85,15 +84,14 @@ export function Navbar() {
                   key={link.href}
                   href={link.href}
                   onClick={(e) => handleLinkClick(e, link.href)}
-                  className={`relative px-4 py-2 text-sm font-semibold tracking-wide transition-colors rounded-full ${
-                    scrolled
+                  className={`relative px-4 py-2 text-sm font-semibold tracking-wide transition-colors rounded-full ${scrolled
                       ? isActive
                         ? "text-[#FF6B00]"
                         : "text-[#0B2347] hover:text-[#FF6B00]"
                       : isActive
-                      ? "text-[#FF6B00]"
-                      : "text-white/90 hover:text-white"
-                  }`}
+                        ? "text-[#FF6B00]"
+                        : "text-white/90 hover:text-white"
+                    }`}
                 >
                   {link.label}
                   {isActive && (
@@ -111,11 +109,10 @@ export function Navbar() {
           <div className="hidden lg:flex items-center gap-4">
             <a
               href={COMPANY_INFO.phoneHref}
-              className={`flex items-center gap-2 text-xs font-semibold tracking-wide transition-colors ${
-                scrolled
+              className={`flex items-center gap-2 text-xs font-semibold tracking-wide transition-colors ${scrolled
                   ? "text-slate-600 hover:text-[#0B2347]"
                   : "text-white/85 hover:text-white"
-              }`}
+                }`}
             >
               <Phone className="w-3.5 h-3.5 text-[#FF6B00]" />
               {COMPANY_INFO.phone}
@@ -135,11 +132,10 @@ export function Navbar() {
             type="button"
             onClick={() => setMobileOpen(true)}
             aria-label="Open menu"
-            className={`lg:hidden p-2 rounded-lg transition-colors ${
-              scrolled
+            className={`lg:hidden p-2 rounded-lg transition-colors ${scrolled
                 ? "text-[#0B2347] hover:bg-slate-100"
                 : "text-white hover:bg-white/10"
-            }`}
+              }`}
           >
             <Menu className="w-6 h-6" />
           </button>
@@ -181,11 +177,10 @@ export function Navbar() {
                     key={link.href}
                     href={link.href}
                     onClick={(e) => handleLinkClick(e, link.href)}
-                    className={`block px-4 py-3 rounded-xl text-base font-semibold transition-colors ${
-                      activeSection === link.href
+                    className={`block px-4 py-3 rounded-xl text-base font-semibold transition-colors ${activeSection === link.href
                         ? "bg-[#FF6B00] text-white"
                         : "text-white/85 hover:bg-white/10 hover:text-white"
-                    }`}
+                      }`}
                   >
                     {link.label}
                   </a>

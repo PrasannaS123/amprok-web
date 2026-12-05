@@ -108,9 +108,8 @@ export function ContactAndFooter() {
                   LET&apos;S POWER YOUR INDUSTRY TOGETHER.
                 </h2>
                 <p
-                  className={`text-slate-600 text-base leading-relaxed ${
-                    SHOW_ENQUIRY_FORM ? "" : "max-w-2xl mx-auto"
-                  }`}
+                  className={`text-slate-600 text-base leading-relaxed ${SHOW_ENQUIRY_FORM ? "" : "max-w-2xl mx-auto"
+                    }`}
                 >
                   Looking for the right motor or gearbox for your application?
                   Our team is ready to assist with product selection, technical
@@ -209,162 +208,162 @@ export function ContactAndFooter() {
                 transition={{ duration: 0.55 }}
                 className="lg:col-span-6"
               >
-              <div className="bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-lg">
-                <h3 className="text-2xl font-extrabold text-[#0B2347] mb-2">
-                  Send an Enquiry
-                </h3>
-                <p className="text-sm text-slate-500 mb-6">
-                  Connect with AMPROK Industries Pvt. Ltd. for product quotes
-                  and technical support.
-                </p>
+                <div className="bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-lg">
+                  <h3 className="text-2xl font-extrabold text-[#0B2347] mb-2">
+                    Send an Enquiry
+                  </h3>
+                  <p className="text-sm text-slate-500 mb-6">
+                    Connect with AMPROK Industries Pvt. Ltd. for product quotes
+                    and technical support.
+                  </p>
 
-                {submitted && (
-                  <motion.div
-                    initial={{ opacity: 0, y: -10 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    className="mb-6 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-800 flex items-center gap-3 text-sm font-medium"
-                  >
-                    <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
-                    Thank you! Your message has been sent successfully. Our
-                    engineering team will reach out shortly.
-                  </motion.div>
-                )}
-
-                {errorMessage && (
-                  <motion.div
-                    initial={{ opacity: 0, y: -10 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    className="mb-6 p-4 rounded-2xl bg-red-50 border border-red-200 text-red-800 flex items-center gap-3 text-sm font-medium"
-                  >
-                    <AlertCircle className="w-5 h-5 text-red-600 shrink-0" />
-                    {errorMessage}
-                  </motion.div>
-                )}
-
-                <form onSubmit={handleSubmit} className="space-y-4">
-                  <div className="grid sm:grid-cols-2 gap-4">
-                    <div>
-                      <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
-                        Your Name *
-                      </label>
-                      <input
-                        type="text"
-                        required
-                        value={formData.name}
-                        onChange={(e) =>
-                          setFormData({ ...formData, name: e.target.value })
-                        }
-                        placeholder="Enter your name"
-                        className="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm text-[#0B2347] focus:outline-none focus:border-[#FF6B00] focus:ring-2 focus:ring-[#FF6B00]/15"
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
-                        Company Name
-                      </label>
-                      <input
-                        type="text"
-                        value={formData.company}
-                        onChange={(e) =>
-                          setFormData({ ...formData, company: e.target.value })
-                        }
-                        placeholder="Your company"
-                        className="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm text-[#0B2347] focus:outline-none focus:border-[#FF6B00] focus:ring-2 focus:ring-[#FF6B00]/15"
-                      />
-                    </div>
-                  </div>
-
-                  <div className="grid sm:grid-cols-2 gap-4">
-                    <div>
-                      <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
-                        Email Address *
-                      </label>
-                      <input
-                        type="email"
-                        required
-                        value={formData.email}
-                        onChange={(e) =>
-                          setFormData({ ...formData, email: e.target.value })
-                        }
-                        placeholder="you@company.com"
-                        className="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm text-[#0B2347] focus:outline-none focus:border-[#FF6B00] focus:ring-2 focus:ring-[#FF6B00]/15"
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
-                        Phone Number *
-                      </label>
-                      <input
-                        type="tel"
-                        required
-                        value={formData.phone}
-                        onChange={(e) =>
-                          setFormData({ ...formData, phone: e.target.value })
-                        }
-                        placeholder="+91 98765 43210"
-                        className="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm text-[#0B2347] focus:outline-none focus:border-[#FF6B00] focus:ring-2 focus:ring-[#FF6B00]/15"
-                      />
-                    </div>
-                  </div>
-
-                  <div>
-                    <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
-                      Product Interest
-                    </label>
-                    <select
-                      value={formData.product}
-                      onChange={(e) =>
-                        setFormData({ ...formData, product: e.target.value })
-                      }
-                      className="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm text-[#0B2347] focus:outline-none focus:border-[#FF6B00] focus:ring-2 focus:ring-[#FF6B00]/15"
+                  {submitted && (
+                    <motion.div
+                      initial={{ opacity: 0, y: -10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      className="mb-6 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-800 flex items-center gap-3 text-sm font-medium"
                     >
-                      {PRODUCTS.map((p) => (
-                        <option key={p.id} value={p.title}>
-                          {p.title}
+                      <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
+                      Thank you! Your message has been sent successfully. Our
+                      engineering team will reach out shortly.
+                    </motion.div>
+                  )}
+
+                  {errorMessage && (
+                    <motion.div
+                      initial={{ opacity: 0, y: -10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      className="mb-6 p-4 rounded-2xl bg-red-50 border border-red-200 text-red-800 flex items-center gap-3 text-sm font-medium"
+                    >
+                      <AlertCircle className="w-5 h-5 text-red-600 shrink-0" />
+                      {errorMessage}
+                    </motion.div>
+                  )}
+
+                  <form onSubmit={handleSubmit} className="space-y-4">
+                    <div className="grid sm:grid-cols-2 gap-4">
+                      <div>
+                        <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                          Your Name *
+                        </label>
+                        <input
+                          type="text"
+                          required
+                          value={formData.name}
+                          onChange={(e) =>
+                            setFormData({ ...formData, name: e.target.value })
+                          }
+                          placeholder="Enter your name"
+                          className="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm text-[#0B2347] focus:outline-none focus:border-[#FF6B00] focus:ring-2 focus:ring-[#FF6B00]/15"
+                        />
+                      </div>
+                      <div>
+                        <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                          Company Name
+                        </label>
+                        <input
+                          type="text"
+                          value={formData.company}
+                          onChange={(e) =>
+                            setFormData({ ...formData, company: e.target.value })
+                          }
+                          placeholder="Your company"
+                          className="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm text-[#0B2347] focus:outline-none focus:border-[#FF6B00] focus:ring-2 focus:ring-[#FF6B00]/15"
+                        />
+                      </div>
+                    </div>
+
+                    <div className="grid sm:grid-cols-2 gap-4">
+                      <div>
+                        <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                          Email Address *
+                        </label>
+                        <input
+                          type="email"
+                          required
+                          value={formData.email}
+                          onChange={(e) =>
+                            setFormData({ ...formData, email: e.target.value })
+                          }
+                          placeholder="you@company.com"
+                          className="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm text-[#0B2347] focus:outline-none focus:border-[#FF6B00] focus:ring-2 focus:ring-[#FF6B00]/15"
+                        />
+                      </div>
+                      <div>
+                        <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                          Phone Number *
+                        </label>
+                        <input
+                          type="tel"
+                          required
+                          value={formData.phone}
+                          onChange={(e) =>
+                            setFormData({ ...formData, phone: e.target.value })
+                          }
+                          placeholder="+91 98765 43210"
+                          className="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm text-[#0B2347] focus:outline-none focus:border-[#FF6B00] focus:ring-2 focus:ring-[#FF6B00]/15"
+                        />
+                      </div>
+                    </div>
+
+                    <div>
+                      <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                        Product Interest
+                      </label>
+                      <select
+                        value={formData.product}
+                        onChange={(e) =>
+                          setFormData({ ...formData, product: e.target.value })
+                        }
+                        className="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm text-[#0B2347] focus:outline-none focus:border-[#FF6B00] focus:ring-2 focus:ring-[#FF6B00]/15"
+                      >
+                        {PRODUCTS.map((p) => (
+                          <option key={p.id} value={p.title}>
+                            {p.title}
+                          </option>
+                        ))}
+                        <option value="OEM / Custom Requirement">
+                          OEM / Custom Requirement
                         </option>
-                      ))}
-                      <option value="OEM / Custom Requirement">
-                        OEM / Custom Requirement
-                      </option>
-                    </select>
-                  </div>
+                      </select>
+                    </div>
 
-                  <div>
-                    <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
-                      Message / Specifications *
-                    </label>
-                    <textarea
-                      rows={4}
-                      required
-                      value={formData.message}
-                      onChange={(e) =>
-                        setFormData({ ...formData, message: e.target.value })
-                      }
-                      placeholder="Share kW rating, RPM, mounting, ratio or quantity..."
-                      className="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm text-[#0B2347] focus:outline-none focus:border-[#FF6B00] focus:ring-2 focus:ring-[#FF6B00]/15"
-                    />
-                  </div>
+                    <div>
+                      <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                        Message / Specifications *
+                      </label>
+                      <textarea
+                        rows={4}
+                        required
+                        value={formData.message}
+                        onChange={(e) =>
+                          setFormData({ ...formData, message: e.target.value })
+                        }
+                        placeholder="Share kW rating, RPM, mounting, ratio or quantity..."
+                        className="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm text-[#0B2347] focus:outline-none focus:border-[#FF6B00] focus:ring-2 focus:ring-[#FF6B00]/15"
+                      />
+                    </div>
 
-                  <button
-                    type="submit"
-                    disabled={isSubmitting}
-                    className="w-full inline-flex items-center justify-center gap-2 bg-[#FF6B00] hover:bg-[#e55f00] disabled:opacity-60 disabled:cursor-not-allowed text-white font-bold py-3.5 px-6 rounded-xl shadow-lg shadow-[#FF6B00]/25 transition-all hover:-translate-y-0.5 cursor-pointer"
-                  >
-                    {isSubmitting ? (
-                      <>
-                        <Loader2 className="w-4 h-4 animate-spin" />
-                        Sending...
-                      </>
-                    ) : (
-                      <>
-                        <Send className="w-4 h-4" />
-                        Send Enquiry
-                      </>
-                    )}
-                  </button>
-                </form>
-              </div>
-            </motion.div>
+                    <button
+                      type="submit"
+                      disabled={isSubmitting}
+                      className="w-full inline-flex items-center justify-center gap-2 bg-[#FF6B00] hover:bg-[#e55f00] disabled:opacity-60 disabled:cursor-not-allowed text-white font-bold py-3.5 px-6 rounded-xl shadow-lg shadow-[#FF6B00]/25 transition-all hover:-translate-y-0.5 cursor-pointer"
+                    >
+                      {isSubmitting ? (
+                        <>
+                          <Loader2 className="w-4 h-4 animate-spin" />
+                          Sending...
+                        </>
+                      ) : (
+                        <>
+                          <Send className="w-4 h-4" />
+                          Send Enquiry
+                        </>
+                      )}
+                    </button>
+                  </form>
+                </div>
+              </motion.div>
             )}
           </div>
         </div>
@@ -419,7 +418,7 @@ export function ContactAndFooter() {
                   { label: "Home", href: "#home" },
                   { label: "About Us", href: "#about" },
                   { label: "Products", href: "#products" },
-                  { label: "Industries", href: "#industries" },
+                  // { label: "Industries", href: "#industries" },
                   { label: "Why AMPROK", href: "#why-amprok" },
                   { label: "Contact Us", href: "#contact" },
                 ].map((l) => (
