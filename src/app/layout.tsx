@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "@fontsource-variable/lexend";
 import "./globals.css";
+import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 
 export const metadata: Metadata = {
   title:
@@ -18,6 +19,7 @@ export default function RootLayout({
     <html lang="en" className="scroll-smooth">
       <body className="font-sans antialiased bg-white text-[#0B2347] selection:bg-[#FF6B00] selection:text-white">
         {children}
+        <WhatsAppFloat />
       </body>
     </html>
   );
