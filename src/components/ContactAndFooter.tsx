@@ -376,13 +376,8 @@ export function ContactAndFooter() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-8 pb-12 border-b border-white/10">
             {/* Brand */}
-<<<<<<< HEAD
             <div className="lg:col-span-3 space-y-4">
               <AmprokLogo variant="dark" className="h-11 w-auto" />
-=======
-            <div className="lg:col-span-4 space-y-4">
-              <AmprokLogo variant="light" className="h-14 sm:h-16 w-auto" />
->>>>>>> 526b554a9dc43e81d12363f84274e7ff0ab4b69f
               <div className="text-xs font-bold tracking-widest text-[#FF8C38]">
                 {COMPANY_INFO.tagline}
               </div>
@@ -500,18 +495,6 @@ export function ContactAndFooter() {
           </div>
         </div>
       </footer>
-
-      {/* Floating WhatsApp Button */}
-      <a
-        href={COMPANY_INFO.whatsappHref}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Chat with AMPROK on WhatsApp"
-        className="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1ebe5d] text-white font-semibold px-4 py-3 rounded-full shadow-lg transition-transform hover:scale-105"
-      >
-        <MessageCircle className="w-5 h-5" />
-        <span className="hidden sm:inline text-sm">WhatsApp</span>
-      </a>
     </>
   );
 }
