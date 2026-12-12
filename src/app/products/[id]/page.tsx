@@ -76,9 +76,9 @@ export default async function ProductDetailsPage({
         </div>
       </section>
 
-      {/* Product Details Content (Indrio Automation layout) */}
-      <main className="flex-1 py-14 sm:py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
+      {/* Product Details Content (Compact Indrio Automation layout) */}
+      <main className="flex-1 py-10 sm:py-14 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           {/* Back Link */}
           <div>
             <Link
@@ -90,14 +90,14 @@ export default async function ProductDetailsPage({
             </Link>
           </div>
 
-          {/* Top Row: Description + Highlights (Left) & Images (Right) */}
-          <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-            <div className="lg:col-span-7 space-y-6">
+          {/* Top Row: Description + Highlights (Left) & Compact Images (Right) */}
+          <div className="grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+            <div className="lg:col-span-6 space-y-5">
               <div>
-                <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0B2347] mb-3">
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0B2347] mb-2.5">
                   Product Description
                 </h2>
-                <div className="w-14 h-1 bg-[#FF6B00] rounded-full mb-5" />
+                <div className="w-14 h-1 bg-[#FF6B00] rounded-full mb-4" />
                 <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
                   {product.overview}
                 </p>
@@ -105,10 +105,10 @@ export default async function ProductDetailsPage({
 
               {/* Key Highlights */}
               <div>
-                <h3 className="text-lg font-extrabold text-[#0B2347] mb-3">
+                <h3 className="text-base sm:text-lg font-extrabold text-[#0B2347] mb-2.5">
                   Key Highlights
                 </h3>
-                <ul className="space-y-2.5">
+                <ul className="space-y-2">
                   {product.highlights.map((hl, i) => (
                     <li
                       key={i}
@@ -124,14 +124,14 @@ export default async function ProductDetailsPage({
               {/* Models if applicable */}
               {product.models && (
                 <div>
-                  <h3 className="text-sm font-bold uppercase tracking-wider text-[#0B2347] mb-2.5">
+                  <h3 className="text-sm font-bold uppercase tracking-wider text-[#0B2347] mb-2">
                     Available Models
                   </h3>
                   <div className="flex flex-wrap gap-2">
                     {product.models.map((model) => (
                       <span
                         key={model}
-                        className="px-3 py-1.5 rounded-lg bg-slate-100 border border-slate-200 text-xs sm:text-sm font-bold text-[#0B2347]"
+                        className="px-3 py-1 rounded-lg bg-slate-100 border border-slate-200 text-xs sm:text-sm font-bold text-[#0B2347]"
                       >
                         {model}
                       </span>
@@ -141,20 +141,30 @@ export default async function ProductDetailsPage({
               )}
             </div>
 
-            {/* Right Column: Product Images */}
-            <div className="lg:col-span-5 space-y-4">
-              {galleryImages.map((img, i) => (
-                <div
-                  key={i}
-                  className="bg-slate-50 border border-slate-200 rounded-3xl p-6 flex items-center justify-center shadow-sm"
-                >
-                  <img
-                    src={img}
-                    alt={`${product.title} view ${i + 1}`}
-                    className="max-h-72 w-auto object-contain"
-                  />
-                </div>
-              ))}
+            {/* Right Column: Compact Product Images (Side-by-side when 2+ images) */}
+            <div className="lg:col-span-6">
+              <div
+                className={
+                  galleryImages.length > 1
+                    ? "grid grid-cols-1 sm:grid-cols-2 gap-4"
+                    : "grid grid-cols-1"
+                }
+              >
+                {galleryImages.map((img, i) => (
+                  <div
+                    key={i}
+                    className="bg-transparent p-2 flex items-center justify-center"
+                  >
+                    <img
+                      src={img}
+                      alt={`${product.title} view ${i + 1}`}
+                      className={`w-full object-contain ${
+                        galleryImages.length > 1 ? "h-52 sm:h-56" : "h-64 sm:h-72"
+                      }`}
+                    />
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
 
@@ -187,18 +197,18 @@ export default async function ProductDetailsPage({
               Technical Information
             </h3>
             <div className="w-14 h-1 bg-[#FF6B00] rounded-full mb-5" />
-            <div className="rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
-              <table className="w-full text-sm sm:text-base">
+            <div className="rounded-2xl border border-slate-200 overflow-x-auto shadow-sm">
+              <table className="w-full text-xs sm:text-sm md:text-base">
                 <tbody className="divide-y divide-slate-200">
                   {product.technicalSpecs.map((spec, i) => (
                     <tr
                       key={spec.label}
                       className={i % 2 === 0 ? "bg-slate-50" : "bg-white"}
                     >
-                      <th className="py-3.5 px-5 text-left font-bold text-[#0B2347] w-2/5 sm:w-1/3">
+                      <th className="py-3 px-3.5 sm:py-3.5 sm:px-5 text-left font-bold text-[#0B2347] w-2/5 sm:w-1/3">
                         {spec.label}
                       </th>
-                      <td className="py-3.5 px-5 text-slate-700">
+                      <td className="py-3 px-3.5 sm:py-3.5 sm:px-5 text-slate-700">
                         {spec.value}
                       </td>
                     </tr>

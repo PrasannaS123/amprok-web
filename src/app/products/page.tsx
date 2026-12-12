@@ -109,22 +109,25 @@ export default function ProductsPage() {
                   href={`/products/${item.id}`}
                   className="group relative block bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-300"
                 >
-                  {/* Image Holder */}
-                  <div className="relative h-72 bg-white p-6 flex items-center justify-center overflow-hidden">
+                  {/* Image Holder — clean transparent/white background */}
+                  <div className="relative h-80 bg-white p-4 pb-16 flex items-center justify-center overflow-hidden">
                     <img
                       src={item.image}
                       alt={item.title}
-                      className="max-h-56 w-auto object-contain transition-transform duration-500 group-hover:scale-108"
+                      className="w-full h-60 object-contain transition-transform duration-500 group-hover:scale-105"
                     />
 
                     {/* Static Bottom Title Bar */}
-                    <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#0B2347] via-[#0B2347]/90 to-transparent px-6 py-4 transition-opacity duration-300 group-hover:opacity-0">
+                    <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#0B2347] via-[#0B2347]/90 to-transparent px-5 sm:px-6 py-4 transition-opacity duration-300 group-hover:opacity-0">
                       <span className="text-[11px] font-bold uppercase tracking-wider text-[#FF8C38] block mb-0.5">
                         {item.badge}
                       </span>
-                      <h3 className="text-lg font-extrabold text-white">
-                        {item.title}
-                      </h3>
+                      <div className="flex items-center justify-between gap-2">
+                        <h3 className="text-base sm:text-lg font-extrabold text-white">
+                          {item.title}
+                        </h3>
+                        <ArrowRight className="w-4 h-4 text-[#FF8C38] shrink-0 md:hidden" />
+                      </div>
                     </div>
 
                     {/* Hover Overlay Box (Indrio Automation style) */}

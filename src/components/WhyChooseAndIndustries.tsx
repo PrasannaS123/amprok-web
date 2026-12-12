@@ -61,7 +61,7 @@ export function WhyChooseAndIndustries() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.45, delay: idx * 0.07 }}
-                className="group p-7 rounded-3xl bg-slate-50 hover:bg-[#0B2347] border border-slate-200/80 hover:border-[#0B2347] transition-all duration-300 shadow-sm hover:shadow-xl"
+                className="group p-7 rounded-3xl bg-white hover:bg-[#0B2347] border border-slate-200 hover:border-[#0B2347] transition-all duration-300"
               >
                 <div className="w-13 h-13 rounded-2xl bg-[#FF6B00]/10 group-hover:bg-[#FF6B00] text-[#FF6B00] group-hover:text-white flex items-center justify-center mb-5 transition-colors">
                   {ICON_MAP[item.iconName]}

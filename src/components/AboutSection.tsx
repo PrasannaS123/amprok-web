@@ -71,7 +71,7 @@ export function AboutSection() {
             transition={{ duration: 0.55, ease: "easeOut" }}
             className="lg:col-span-5"
           >
-            <div className="relative rounded-3xl overflow-hidden shadow-xl border border-slate-200 bg-slate-50 p-6">
+            <div className="relative rounded-3xl overflow-hidden border border-slate-200 bg-white p-6">
               <div className="bg-white rounded-2xl p-4 flex items-center justify-center border border-slate-100">
                 <motion.img
                   src="/images/products/three-phase-motor.png"

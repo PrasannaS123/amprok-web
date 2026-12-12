@@ -59,16 +59,17 @@ export function HeroSlider() {
         </motion.div>
       </AnimatePresence>
 
-      {/* Main Content (Left Aligned Only - No Right-Side Box) */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-24 w-full">
-        <div className="max-w-2xl">
+      {/* Main Content (Fixed consistent position across all 5 slides) */}
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 sm:pt-28 pb-24 w-full">
+        <div className="max-w-2xl xl:max-w-3xl min-h-[270px] sm:min-h-[320px] flex flex-col justify-center">
           <AnimatePresence mode="wait">
             <motion.div
               key={slide.id}
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -14 }}
-              transition={{ duration: 0.5, ease: "easeOut" }}
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 0.4, ease: "easeOut" }}
+              className="w-full"
             >
               {/* Badge */}
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FF6B00]/20 border border-[#FF6B00]/50 text-[#FF9B52] text-xs font-bold tracking-wider uppercase mb-5 backdrop-blur-sm">
@@ -85,7 +86,7 @@ export function HeroSlider() {
               </h1>
 
               {/* Description */}
-              <p className="text-sm sm:text-base lg:text-lg text-slate-100/95 leading-relaxed mb-7">
+              <p className="text-sm sm:text-base lg:text-lg text-slate-100/95 leading-relaxed mb-7 min-h-[72px] sm:min-h-[84px]">
                 {slide.description}
               </p>
 
@@ -121,11 +122,10 @@ export function HeroSlider() {
                 type="button"
                 aria-label={`Go to slide ${idx + 1}`}
                 onClick={() => setCurrent(idx)}
-                className={`h-2 rounded-full transition-all cursor-pointer ${
-                  idx === current
+                className={`h-2 rounded-full transition-all cursor-pointer ${idx === current
                     ? "w-10 bg-[#FF6B00]"
                     : "w-2.5 bg-white/45 hover:bg-white/75"
-                }`}
+                  }`}
               />
             ))}
           </div>

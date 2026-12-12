@@ -9,7 +9,7 @@ export function LandingProductShowcase() {
   return (
     <section
       id="products"
-      className="py-16 sm:py-20 lg:py-24 bg-slate-50 relative overflow-hidden"
+      className="py-16 sm:py-20 lg:py-24 bg-white relative overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
@@ -36,18 +36,18 @@ export function LandingProductShowcase() {
           </p>
         </motion.div>
 
-        {/* Motor Anatomy Reference Image — Clean display with NO text above or over the image */}
+        {/* Motor Anatomy Reference Image — Clean plain white display with NO text above or over the image and NO box shadow */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.55 }}
-          className="bg-white rounded-3xl border border-slate-200 shadow-lg p-4 sm:p-8 lg:p-10 max-w-5xl mx-auto"
+          className="bg-white p-2 sm:p-4 max-w-5xl mx-auto"
         >
           <img
             src="/images/products/motor-anatomy.png"
             alt="AMPROK Industrial Electric Motor Components"
-            className="w-full h-auto object-contain mx-auto rounded-2xl"
+            className="w-full h-auto object-contain mx-auto"
           />
         </motion.div>
 

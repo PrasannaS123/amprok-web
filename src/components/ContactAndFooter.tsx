@@ -13,6 +13,7 @@ import {
   AlertCircle,
   Loader2,
   Building2,
+  MessageCircle,
 } from "lucide-react";
 import { COMPANY_INFO, PRODUCTS } from "@/data/amprokData";
 import { AmprokLogo } from "./AmprokLogo";
@@ -118,7 +119,7 @@ export function ContactAndFooter() {
                 </p>
               </div>
 
-              {/* Registered Address Card (Warehouse Address removed) */}
+              {/* Registered Address Card (2-3 line formatted address) */}
               <div className="flex items-start gap-4 p-5 sm:p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#FF6B00]/40 transition-colors">
                 <div className="w-11 h-11 rounded-xl bg-[#0B2347] text-white flex items-center justify-center shrink-0">
                   <Building2 className="w-5 h-5 text-[#FF6B00]" />
@@ -131,17 +132,20 @@ export function ContactAndFooter() {
                     {COMPANY_INFO.registeredAddress.company}
                   </div>
                   <p className="text-sm text-slate-700 mt-1 leading-relaxed">
-                    {COMPANY_INFO.registeredAddress.line1}{" "}
-                    {COMPANY_INFO.registeredAddress.line2}
+                    907/B2, Rayarpalayam, Somanur Road,
+                    <br />
+                    Karumathampatti, Coimbatore, Avanashi,
+                    <br />
+                    Tamil Nadu – 641659
                   </p>
                 </div>
               </div>
 
-              {/* Phone & Full Email */}
-              <div className="grid grid-cols-1 sm:grid-cols-12 gap-4">
+              {/* Phone, WhatsApp & Full Email (Email on one full line) */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4">
                 <a
                   href={COMPANY_INFO.phoneHref}
-                  className="sm:col-span-5 flex items-center gap-3.5 p-4 sm:p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#FF6B00] transition-colors"
+                  className="lg:col-span-3 flex items-center gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#FF6B00] transition-colors"
                 >
                   <div className="w-10 h-10 rounded-xl bg-[#FF6B00]/10 text-[#FF6B00] flex items-center justify-center shrink-0">
                     <Phone className="w-5 h-5" />
@@ -157,8 +161,27 @@ export function ContactAndFooter() {
                 </a>
 
                 <a
+                  href={COMPANY_INFO.whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="lg:col-span-3 flex items-center gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#25D366] transition-colors"
+                >
+                  <div className="w-10 h-10 rounded-xl bg-[#25D366]/15 text-[#16a34a] flex items-center justify-center shrink-0">
+                    <MessageCircle className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <div className="text-xs font-semibold text-slate-500">
+                      WhatsApp
+                    </div>
+                    <div className="text-sm font-bold text-[#0B2347] whitespace-nowrap">
+                      {COMPANY_INFO.whatsapp}
+                    </div>
+                  </div>
+                </a>
+
+                <a
                   href={COMPANY_INFO.emailHref}
-                  className="sm:col-span-7 flex items-center gap-3.5 p-4 sm:p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#FF6B00] transition-colors"
+                  className="sm:col-span-2 lg:col-span-6 flex items-center gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#FF6B00] transition-colors"
                 >
                   <div className="w-10 h-10 rounded-xl bg-[#FF6B00]/10 text-[#FF6B00] flex items-center justify-center shrink-0">
                     <Mail className="w-5 h-5" />
@@ -167,7 +190,7 @@ export function ContactAndFooter() {
                     <div className="text-xs font-semibold text-slate-500">
                       Email
                     </div>
-                    <div className="text-sm font-bold text-[#0B2347] break-all sm:break-words">
+                    <div className="text-[12px] sm:text-sm font-bold text-[#0B2347] whitespace-nowrap">
                       {COMPANY_INFO.email}
                     </div>
                   </div>
@@ -351,10 +374,10 @@ export function ContactAndFooter() {
       {/* Footer */}
       <footer className="bg-[#061327] text-white pt-16 pb-8 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+          <div className="grid md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-8 pb-12 border-b border-white/10">
             {/* Brand */}
-            <div className="lg:col-span-4 space-y-4">
-              <AmprokLogo variant="light" className="h-11 w-auto" />
+            <div className="lg:col-span-3 space-y-4">
+              <AmprokLogo variant="dark" className="h-11 w-auto" />
               <div className="text-xs font-bold tracking-widest text-[#FF8C38]">
                 {COMPANY_INFO.tagline}
               </div>
@@ -363,7 +386,7 @@ export function ContactAndFooter() {
               </p>
               <div className="pt-2 space-y-2 text-sm text-slate-300">
                 <div className="flex items-center gap-2.5">
-                  <Phone className="w-4 h-4 text-[#FF6B00]" />
+                  <Phone className="w-4 h-4 text-[#FF6B00] shrink-0" />
                   <a
                     href={COMPANY_INFO.phoneHref}
                     className="hover:text-white transition-colors"
@@ -372,7 +395,18 @@ export function ContactAndFooter() {
                   </a>
                 </div>
                 <div className="flex items-center gap-2.5">
-                  <Mail className="w-4 h-4 text-[#FF6B00]" />
+                  <MessageCircle className="w-4 h-4 text-[#25D366] shrink-0" />
+                  <a
+                    href={COMPANY_INFO.whatsappHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-white transition-colors"
+                  >
+                    {COMPANY_INFO.whatsapp} (WhatsApp)
+                  </a>
+                </div>
+                <div className="flex items-center gap-2.5">
+                  <Mail className="w-4 h-4 text-[#FF6B00] shrink-0" />
                   <a
                     href={COMPANY_INFO.emailHref}
                     className="hover:text-white transition-colors break-all"
@@ -381,7 +415,7 @@ export function ContactAndFooter() {
                   </a>
                 </div>
                 <div className="flex items-center gap-2.5">
-                  <Globe className="w-4 h-4 text-[#FF6B00]" />
+                  <Globe className="w-4 h-4 text-[#FF6B00] shrink-0" />
                   <span>{COMPANY_INFO.website}</span>
                 </div>
               </div>
@@ -432,8 +466,8 @@ export function ContactAndFooter() {
               </ul>
             </div>
 
-            {/* Location (Registered Office only) */}
-            <div className="lg:col-span-3 space-y-4">
+            {/* Location (Registered Office with full single-line company name) */}
+            <div className="lg:col-span-4 space-y-4">
               <h4 className="text-sm font-bold uppercase tracking-wider text-white">
                 Registered Office
               </h4>
@@ -442,9 +476,10 @@ export function ContactAndFooter() {
                   <MapPin className="w-4 h-4 shrink-0" />
                   Coimbatore, Tamil Nadu
                 </div>
-                <p className="leading-relaxed">
+                <div className="font-semibold text-white text-[11px] sm:text-[13px] sm:whitespace-nowrap">
                   {COMPANY_INFO.registeredAddress.company}
-                  <br />
+                </div>
+                <p className="leading-relaxed">
                   {COMPANY_INFO.registeredAddress.line1}{" "}
                   {COMPANY_INFO.registeredAddress.line2}
                 </p>
@@ -460,6 +495,18 @@ export function ContactAndFooter() {
           </div>
         </div>
       </footer>
+
+      {/* Floating WhatsApp Button */}
+      <a
+        href={COMPANY_INFO.whatsappHref}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat with AMPROK on WhatsApp"
+        className="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1ebe5d] text-white font-semibold px-4 py-3 rounded-full shadow-lg transition-transform hover:scale-105"
+      >
+        <MessageCircle className="w-5 h-5" />
+        <span className="hidden sm:inline text-sm">WhatsApp</span>
+      </a>
     </>
   );
 }

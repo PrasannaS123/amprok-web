@@ -52,6 +52,8 @@ export const COMPANY_INFO = {
     "Industrial Electric Motors | Energy Efficient Motors | Worm Gearboxes | Helical Gearboxes | Gear Motors",
   phone: "+91 84382 93939",
   phoneHref: "tel:+918438293939",
+  whatsapp: "+91 91500 39301",
+  whatsappHref: "https://wa.me/919150039301",
   email: "amprokinduspvtltd@gmail.com",
   emailHref: "mailto:amprokinduspvtltd@gmail.com",
   website: "www.amprok.co.in",
@@ -148,7 +150,7 @@ export const PRODUCTS: ProductItem[] = [
     image: "/images/products/three-phase-motor.png",
     gallery: [
       "/images/products/three-phase-motor.png",
-      "/images/products/flange-motor.png",
+      "/images/products/three-phase-motor1.png",
     ],
     badge: "Frame 63 – 225 | 0.18 – 37 kW",
     highlights: [
@@ -237,6 +239,10 @@ export const PRODUCTS: ProductItem[] = [
     overview:
       "AMPROK offers a reliable range of single-phase AC induction motors, designed for efficient operation, dependable starting performance and long service life. Suitable for domestic, commercial and light industrial applications.",
     image: "/images/products/single-phase-motor.png",
+    gallery: [
+      "/images/products/single-phase-motor.png",
+      "/images/products/single-phase-motor1.png",
+    ],
     badge: "Frame 80 – 112 | 0.37 – 2.20 kW",
     highlights: [
       "High starting torque & smooth continuous S1 operation",
@@ -278,7 +284,7 @@ export const PRODUCTS: ProductItem[] = [
       "Compact, lightweight all-aluminum worm gearboxes with universal mounting and smooth speed reduction.",
     overview:
       "AMPROK offers a versatile range of NMRV worm gearboxes, designed for compact installation, smooth power transmission and reliable speed reduction. Manufactured for durability and consistent performance, these gearboxes provide flexible mounting solutions for a wide range of industrial applications.",
-    image: "/images/products/nmrv-worm-gearbox.jpg",
+    image: "/images/products/nmrv-worm-gearbox.png",
     badge: "Models 30 – 150 | Ratio 7.5:1 – 100:1",
     highlights: [
       "All-aluminum corrosion-resistant housing",
@@ -322,7 +328,7 @@ export const PRODUCTS: ProductItem[] = [
       "Premium cast iron inline helical gearboxes built for high torque output, low noise and continuous-duty operation.",
     overview:
       "AMPROK offers a premium range of inline helical gearboxes, engineered for efficient power transmission, high torque output and smooth, quiet operation. Featuring precision-engineered helical gears and a compact design, these gearboxes deliver excellent performance, reliability and durability for demanding industrial applications.",
-    image: "/images/products/inline-helical-gearbox.jpg",
+    image: "/images/products/inline-helical-gearbox.png",
     badge: "Models H-10 – 90 | Ratio 3.50:1 – 160:1",
     highlights: [
       "High-efficiency precision-engineered helical gears",

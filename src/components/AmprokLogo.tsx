@@ -7,17 +7,10 @@ interface AmprokLogoProps {
 }
 
 export function AmprokLogo({
-  variant = "dark",
   className = "h-10 w-auto",
 }: AmprokLogoProps) {
   return (
-    <div
-      className={`inline-flex items-center transition-all duration-300 ${
-        variant === "light"
-          ? "bg-white/95 px-3 py-1.5 rounded-xl shadow-sm"
-          : ""
-      }`}
-    >
+    <div className="inline-flex items-center">
       <img
         src={amprokLogoImg.src}
         alt="AMPROK Industries Private Limited"
