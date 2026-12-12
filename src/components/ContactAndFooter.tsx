@@ -376,8 +376,13 @@ export function ContactAndFooter() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-8 pb-12 border-b border-white/10">
             {/* Brand */}
+<<<<<<< HEAD
             <div className="lg:col-span-3 space-y-4">
               <AmprokLogo variant="dark" className="h-11 w-auto" />
+=======
+            <div className="lg:col-span-4 space-y-4">
+              <AmprokLogo variant="light" className="h-14 sm:h-16 w-auto" />
+>>>>>>> 526b554a9dc43e81d12363f84274e7ff0ab4b69f
               <div className="text-xs font-bold tracking-widest text-[#FF8C38]">
                 {COMPANY_INFO.tagline}
               </div>

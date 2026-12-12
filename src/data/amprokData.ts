@@ -52,8 +52,12 @@ export const COMPANY_INFO = {
     "Industrial Electric Motors | Energy Efficient Motors | Worm Gearboxes | Helical Gearboxes | Gear Motors",
   phone: "+91 84382 93939",
   phoneHref: "tel:+918438293939",
+<<<<<<< HEAD
   whatsapp: "+91 91500 39301",
   whatsappHref: "https://wa.me/919150039301",
+=======
+  whatsappHref: "https://wa.me/918438293939",
+>>>>>>> 526b554a9dc43e81d12363f84274e7ff0ab4b69f
   email: "amprokinduspvtltd@gmail.com",
   emailHref: "mailto:amprokinduspvtltd@gmail.com",
   website: "www.amprok.co.in",
@@ -62,7 +66,7 @@ export const COMPANY_INFO = {
     label: "Registered Address",
     company: "AMPROK INDUSTRIES PRIVATE LIMITED",
     line1: "907/B2, Rayarpalayam, Somanur Road, Karumathampatti,",
-    line2: "Coimbatore, Avanashi, Tamil Nadu – 641659",
+    line2: "Coimbatore, Tamil Nadu – 641659",
   },
 };
 
@@ -150,7 +154,10 @@ export const PRODUCTS: ProductItem[] = [
     image: "/images/products/three-phase-motor.png",
     gallery: [
       "/images/products/three-phase-motor.png",
+<<<<<<< HEAD
       "/images/products/three-phase-motor1.png",
+=======
+>>>>>>> 526b554a9dc43e81d12363f84274e7ff0ab4b69f
     ],
     badge: "Frame 63 – 225 | 0.18 – 37 kW",
     highlights: [

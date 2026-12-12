@@ -8,6 +8,7 @@ import {
   Layers,
   Wrench,
   PhoneCall,
+  Factory,
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { ContactAndFooter } from "@/components/ContactAndFooter";
@@ -41,7 +42,7 @@ export default async function ProductDetailsPage({
       <Navbar />
 
       {/* Breadcrumb Banner */}
-      <section className="relative pt-28 pb-14 sm:pt-32 sm:pb-16 bg-[#07162E] text-white overflow-hidden">
+      <section className="relative py-10 sm:py-12 bg-[#07162E] text-white overflow-hidden">
         <div
           className="pointer-events-none absolute inset-0 opacity-15"
           style={{
@@ -76,9 +77,15 @@ export default async function ProductDetailsPage({
         </div>
       </section>
 
+<<<<<<< HEAD
       {/* Product Details Content (Compact Indrio Automation layout) */}
       <main className="flex-1 py-10 sm:py-14 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+=======
+      {/* Product Details Content */}
+      <main className="flex-1 py-6 sm:py-8 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
+>>>>>>> 526b554a9dc43e81d12363f84274e7ff0ab4b69f
           {/* Back Link */}
           <div>
             <Link
@@ -90,6 +97,7 @@ export default async function ProductDetailsPage({
             </Link>
           </div>
 
+<<<<<<< HEAD
           {/* Top Row: Description + Highlights (Left) & Compact Images (Right) */}
           <div className="grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
             <div className="lg:col-span-6 space-y-5">
@@ -98,6 +106,16 @@ export default async function ProductDetailsPage({
                   Product Description
                 </h2>
                 <div className="w-14 h-1 bg-[#FF6B00] rounded-full mb-4" />
+=======
+          {/* Top Row: Description + Highlights (Left) & Images (Right) */}
+          <div className="grid lg:grid-cols-12 gap-6 items-start">
+            <div className="lg:col-span-7 space-y-3.5">
+              <div>
+                <h2 className="text-xl sm:text-2xl font-extrabold text-[#0B2347] mb-2">
+                  Product Description
+                </h2>
+                <div className="w-12 h-1 bg-[#FF6B00] rounded-full mb-3" />
+>>>>>>> 526b554a9dc43e81d12363f84274e7ff0ab4b69f
                 <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
                   {product.overview}
                 </p>
@@ -112,9 +130,9 @@ export default async function ProductDetailsPage({
                   {product.highlights.map((hl, i) => (
                     <li
                       key={i}
-                      className="flex items-start gap-2.5 text-sm sm:text-base text-slate-700"
+                      className="flex items-start gap-2 text-sm text-slate-700"
                     >
-                      <CheckCircle2 className="w-5 h-5 text-[#FF6B00] shrink-0 mt-0.5" />
+                      <CheckCircle2 className="w-4 h-4 text-[#FF6B00] shrink-0 mt-0.5" />
                       <span>{hl}</span>
                     </li>
                   ))}
@@ -124,14 +142,22 @@ export default async function ProductDetailsPage({
               {/* Models if applicable */}
               {product.models && (
                 <div>
+<<<<<<< HEAD
                   <h3 className="text-sm font-bold uppercase tracking-wider text-[#0B2347] mb-2">
+=======
+                  <h3 className="text-xs font-bold uppercase tracking-wider text-[#0B2347] mb-2">
+>>>>>>> 526b554a9dc43e81d12363f84274e7ff0ab4b69f
                     Available Models
                   </h3>
                   <div className="flex flex-wrap gap-2">
                     {product.models.map((model) => (
                       <span
                         key={model}
+<<<<<<< HEAD
                         className="px-3 py-1 rounded-lg bg-slate-100 border border-slate-200 text-xs sm:text-sm font-bold text-[#0B2347]"
+=======
+                        className="px-3 py-1 rounded-lg bg-slate-100 border border-slate-200 text-xs font-bold text-[#0B2347]"
+>>>>>>> 526b554a9dc43e81d12363f84274e7ff0ab4b69f
                       >
                         {model}
                       </span>
@@ -141,6 +167,7 @@ export default async function ProductDetailsPage({
               )}
             </div>
 
+<<<<<<< HEAD
             {/* Right Column: Compact Product Images (Side-by-side when 2+ images) */}
             <div className="lg:col-span-6">
               <div
@@ -165,6 +192,22 @@ export default async function ProductDetailsPage({
                   </div>
                 ))}
               </div>
+=======
+            {/* Right Column: Product Images (Uniform Size, Stacked) */}
+            <div className="lg:col-span-5 space-y-3">
+              {galleryImages.map((img, i) => (
+                <div
+                  key={i}
+                  className="h-60 sm:h-64 w-full bg-slate-50 border border-slate-200 rounded-2xl p-4 flex items-center justify-center"
+                >
+                  <img
+                    src={img}
+                    alt={`${product.title} view ${i + 1}`}
+                    className="w-full h-full object-contain"
+                  />
+                </div>
+              ))}
+>>>>>>> 526b554a9dc43e81d12363f84274e7ff0ab4b69f
             </div>
           </div>
 
@@ -190,25 +233,38 @@ export default async function ProductDetailsPage({
             </div>
           )}
 
-          {/* Technical Information Table */}
+          {/* Technical Information Table (Compressed) */}
           <div>
             <h3 className="text-xl sm:text-2xl font-extrabold text-[#0B2347] flex items-center gap-2.5 mb-2">
               <Layers className="w-5 h-5 text-[#FF6B00]" />
               Technical Information
             </h3>
+<<<<<<< HEAD
             <div className="w-14 h-1 bg-[#FF6B00] rounded-full mb-5" />
             <div className="rounded-2xl border border-slate-200 overflow-x-auto shadow-sm">
               <table className="w-full text-xs sm:text-sm md:text-base">
+=======
+            <div className="w-12 h-1 bg-[#FF6B00] rounded-full mb-4" />
+            <div className="max-w-3xl rounded-xl border border-slate-200 overflow-hidden shadow-sm">
+              <table className="w-full text-xs sm:text-sm">
+>>>>>>> 526b554a9dc43e81d12363f84274e7ff0ab4b69f
                 <tbody className="divide-y divide-slate-200">
                   {product.technicalSpecs.map((spec, i) => (
                     <tr
                       key={spec.label}
                       className={i % 2 === 0 ? "bg-slate-50" : "bg-white"}
                     >
+<<<<<<< HEAD
                       <th className="py-3 px-3.5 sm:py-3.5 sm:px-5 text-left font-bold text-[#0B2347] w-2/5 sm:w-1/3">
                         {spec.label}
                       </th>
                       <td className="py-3 px-3.5 sm:py-3.5 sm:px-5 text-slate-700">
+=======
+                      <th className="py-2 px-4 text-left font-bold text-[#0B2347] w-2/5 sm:w-1/3">
+                        {spec.label}
+                      </th>
+                      <td className="py-2 px-4 text-slate-700">
+>>>>>>> 526b554a9dc43e81d12363f84274e7ff0ab4b69f
                         {spec.value}
                       </td>
                     </tr>
@@ -218,20 +274,25 @@ export default async function ProductDetailsPage({
             </div>
           </div>
 
-          {/* Industrial Applications */}
+          {/* Industrial Applications (Industries Served Card Style) */}
           <div>
             <h3 className="text-xl sm:text-2xl font-extrabold text-[#0B2347] mb-2">
-              Industrial Applications
+              Applications
             </h3>
-            <div className="w-14 h-1 bg-[#FF6B00] rounded-full mb-5" />
-            <div className="flex flex-wrap gap-2.5">
+            <div className="w-12 h-1 bg-[#FF6B00] rounded-full mb-4" />
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
               {product.applications.map((app) => (
-                <span
+                <div
                   key={app}
-                  className="px-4 py-2 rounded-full bg-[#0B2347]/5 border border-[#0B2347]/15 text-xs sm:text-sm font-semibold text-[#0B2347]"
+                  className="bg-white rounded-2xl border border-slate-200/90 shadow-sm p-4 flex items-center gap-3.5 hover:border-[#FF6B00]/50 hover:shadow-md transition-all"
                 >
-                  {app}
-                </span>
+                  <div className="w-10 h-10 rounded-xl bg-[#FF6B00]/10 text-[#FF6B00] flex items-center justify-center shrink-0">
+                    <Factory className="w-5 h-5" />
+                  </div>
+                  <span className="text-sm font-semibold text-[#0B2347] leading-snug">
+                    {app}
+                  </span>
+                </div>
               ))}
             </div>
           </div>
