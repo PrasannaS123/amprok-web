@@ -143,22 +143,27 @@ export function ContactAndFooter() {
 
               {/* Phone, WhatsApp & Full Email (Email on one full line) */}
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4">
-                <a
-                  href={COMPANY_INFO.phoneHref}
-                  className="lg:col-span-3 flex items-center gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#FF6B00] transition-colors"
-                >
-                  <div className="w-10 h-10 rounded-xl bg-[#FF6B00]/10 text-[#FF6B00] flex items-center justify-center shrink-0">
+                <div className="lg:col-span-4 flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#FF6B00] transition-colors">
+                  <div className="w-10 h-10 rounded-xl bg-[#FF6B00]/10 text-[#FF6B00] flex items-center justify-center shrink-0 mt-0.5">
                     <Phone className="w-5 h-5" />
                   </div>
                   <div>
-                    <div className="text-xs font-semibold text-slate-500">
+                    <div className="text-xs font-semibold text-slate-500 mb-0.5">
                       Phone
                     </div>
-                    <div className="text-sm font-bold text-[#0B2347] whitespace-nowrap">
-                      {COMPANY_INFO.phone}
+                    <div className="flex flex-col space-y-0.5">
+                      {COMPANY_INFO.phones.map((ph) => (
+                        <a
+                          key={ph.label}
+                          href={ph.href}
+                          className="text-sm font-bold text-[#0B2347] hover:text-[#FF6B00] transition-colors whitespace-nowrap"
+                        >
+                          {ph.label}
+                        </a>
+                      ))}
                     </div>
                   </div>
-                </a>
+                </div>
 
                 <a
                   href={COMPANY_INFO.whatsappHref}
@@ -181,7 +186,7 @@ export function ContactAndFooter() {
 
                 <a
                   href={COMPANY_INFO.emailHref}
-                  className="sm:col-span-2 lg:col-span-6 flex items-center gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#FF6B00] transition-colors"
+                  className="sm:col-span-2 lg:col-span-5 flex items-center gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#FF6B00] transition-colors"
                 >
                   <div className="w-10 h-10 rounded-xl bg-[#FF6B00]/10 text-[#FF6B00] flex items-center justify-center shrink-0">
                     <Mail className="w-5 h-5" />
@@ -385,14 +390,19 @@ export function ContactAndFooter() {
                 {COMPANY_INFO.subTagline}
               </p>
               <div className="pt-2 space-y-2 text-sm text-slate-300">
-                <div className="flex items-center gap-2.5">
-                  <Phone className="w-4 h-4 text-[#FF6B00] shrink-0" />
-                  <a
-                    href={COMPANY_INFO.phoneHref}
-                    className="hover:text-white transition-colors"
-                  >
-                    {COMPANY_INFO.phone}
-                  </a>
+                <div className="flex items-start gap-2.5">
+                  <Phone className="w-4 h-4 text-[#FF6B00] shrink-0 mt-1" />
+                  <div className="flex flex-col space-y-1">
+                    {COMPANY_INFO.phones.map((ph) => (
+                      <a
+                        key={ph.label}
+                        href={ph.href}
+                        className="hover:text-white transition-colors"
+                      >
+                        {ph.label}
+                      </a>
+                    ))}
+                  </div>
                 </div>
                 <div className="flex items-center gap-2.5">
                   <MessageCircle className="w-4 h-4 text-[#25D366] shrink-0" />

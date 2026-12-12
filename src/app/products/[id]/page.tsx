@@ -160,7 +160,9 @@ export default async function ProductDetailsPage({
                       src={img}
                       alt={`${product.title} view ${i + 1}`}
                       className={`w-full object-contain ${
-                        galleryImages.length > 1 ? "h-52 sm:h-56" : "h-64 sm:h-72"
+                        galleryImages.length > 1
+                          ? "max-w-[240px] sm:max-w-[260px] h-48 sm:h-52"
+                          : "h-64 sm:h-72"
                       }`}
                     />
                   </div>

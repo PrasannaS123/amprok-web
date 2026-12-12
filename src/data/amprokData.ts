@@ -50,8 +50,13 @@ export const COMPANY_INFO = {
   tagline: "POWERING INDUSTRIES. DRIVING PERFORMANCE.",
   subTagline:
     "Industrial Electric Motors | Energy Efficient Motors | Worm Gearboxes | Helical Gearboxes | Gear Motors",
-  phone: "+91 84382 93939",
-  phoneHref: "tel:+918438293939",
+  phone: "+91 91500 39301",
+  phoneHref: "tel:+919150039301",
+  phones: [
+    { label: "+91 91500 39301", href: "tel:+919150039301" },
+    { label: "+91 91500 39302", href: "tel:+919150039302" },
+    { label: "+91 91500 39303", href: "tel:+919150039303" },
+  ],
   whatsapp: "+91 91500 39301",
   whatsappHref: "https://wa.me/919150039301",
   email: "amprokinduspvtltd@gmail.com",
